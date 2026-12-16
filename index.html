@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ШІ-агенти: гід Інституту масової інформації</title>
+<meta name="description" content="ChatGPT dots, Claude Duet, Grok Bot і Gemini Tasks простими словами: що вміють, скільки коштують, чи працюють в Україні, як ставити їм завдання голосом і готові промпти для працівників ІМІ.">
+<meta name="theme-color" content="#405bff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="ШІ-агенти: гід Інституту масової інформації">
+<meta property="og:description" content="Що вміють ChatGPT dots, Claude Duet, Grok Bot і Gemini Tasks, скільки коштують і з чого почати.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/KyivTypeSans-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/overpass-imi-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+
+<header class="top">
+  <div class="hdr">
+    <a class="brand" href="#top" aria-label="Інститут масової інформації, на початок сторінки"><img src="assets/img/imi-logo.svg" alt="Інститут масової інформації" width="123" height="44"></a>
+    <nav class="nav" aria-label="Розділи сторінки">
+      <ul>
+        <li><a href="#what"><span class="lbl">Що це</span></a></li>
+        <li><a href="#agents"><span class="lbl">Агенти</span></a></li>
+        <li><a href="#voice"><span class="lbl">Голосом</span></a></li>
+        <li><a href="#cos"><span class="lbl">Chief of Staff</span></a></li>
+        <li><a href="#compare"><span class="lbl">Порівняння</span></a></li>
+        <li><a href="#safety"><span class="lbl">Безпека</span></a></li>
+      </ul>
+    </nav>
+    <button class="round burger-btn" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  </div>
+</header>
+
+<div id="menu" class="mmenu" role="dialog" aria-modal="true" aria-label="Меню" aria-hidden="true" inert>
+  <div class="mmenu__wrap">
+    <div class="mmenu__bar">
+      <a class="brand" href="#top" aria-label="Інститут масової інформації, на початок сторінки"><img src="assets/img/imi-logo-white.svg" alt="Інститут масової інформації" width="112" height="40"></a>
+      <button class="round mmenu__close" type="button" aria-label="Закрити меню"><span class="burger is-x" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div>
+    <nav class="mmenu__nav" aria-label="Розділи сторінки">
+      <ul>
+        <li style="--i:0"><a href="#what"><span class="lbl">Що це</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li style="--i:1"><a href="#agents"><span class="lbl">Агенти</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li style="--i:2"><a href="#voice"><span class="lbl">Завдання голосом</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li style="--i:3"><a href="#cos"><span class="lbl">Промпт Chief of Staff</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li style="--i:4"><a href="#compare"><span class="lbl">Порівняння</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li style="--i:5"><a href="#choose"><span class="lbl">Що обрати</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li style="--i:6"><a href="#safety"><span class="lbl">Безпека</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      </ul>
+    </nav>
+    <div class="mmenu__foot" style="--i:7">
+      <p>Питання чи доповнення до гіда</p>
+      <button class="mmenu__mail" type="button" data-copy="#mail-text" data-done="Адресу скопійовано"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">info@imi.org.ua</span></button>
+    </div>
+  </div>
+</div>
+
+<section class="hero" id="top">
+  <div class="hero__box">
+    <svg class="hero__rings hero__rings--a" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 10"/><circle cx="300" cy="300" r="220" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="40 18"/></svg>
+    <svg class="hero__rings hero__rings--b" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="280" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="90 30 6 30"/></svg>
+    <div class="hero__text">
+      <h1 class="dp">ШІ-агенти, які працюють, поки ви зайняті</h1>
+      <p class="hero__lead">ChatGPT dots, Claude Duet, Grok Bot і Gemini Tasks мають власний хмарний комп'ютер, заходять у пошту й календар, виконують завдання за розкладом і самі пишуть вам, коли потрібне ваше рішення. Завдання їм можна просто надиктувати голосом. Тут коротко про кожного: що вміє, скільки коштує, чи працює в Україні і з чого почати.</p>
+    </div>
+    <div class="hero__side">
+      <div class="tiles">
+        <button class="tile" type="button" data-open="dots"><img src="assets/img/chatgpt.svg" alt="" width="56" height="56"><span><span class="tile__name dp" style="display:block">ChatGPT dots</span><span class="tile__by">OpenAI</span></span></button>
+        <button class="tile" type="button" data-open="duet"><img src="assets/img/claude.svg" alt="" width="56" height="56"><span><span class="tile__name dp" style="display:block">Claude Duet</span><span class="tile__by">Anthropic</span></span></button>
+        <button class="tile" type="button" data-open="grok"><img src="assets/img/grokbot.svg" alt="" width="56" height="56"><span><span class="tile__name dp" style="display:block">Grok Bot</span><span class="tile__by">SpaceXSI (колишня xAI)</span></span></button>
+        <button class="tile" type="button" data-open="gemini"><img src="assets/img/gemini.svg" alt="" width="56" height="56"><span><span class="tile__name dp" style="display:block">Gemini Tasks</span><span class="tile__by">Google</span></span></button>
+      </div>
+      <div class="hero__fig">
+        <span class="hero__num dp" aria-hidden="true">4</span>
+        <p><span class="sr-only">Чотири </span>агенти, яких уже можна підключити до пошти, календаря й робочих чатів</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main id="main" class="wrap">
+
+  <section id="what" class="sheet">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <span class="tag tag--tint tag--lg"><span class="lbl">Що це</span></span>
+        <h2 class="h2 dp">Чим агент відрізняється від звичайного чату</h2>
+      </div>
+      <p class="sec-head__lead">У чаті ви ставите запитання й читаєте відповідь, поки вкладка відкрита. Агенту дають завдання, і він виконує його сам на своєму комп'ютері в хмарі, навіть коли ваш ноутбук закритий. Коли треба щось уточнити або погодити, він пише вам.</p>
+    </div>
+    <div class="what">
+      <div class="what__item">
+        <span class="what__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3 class="dp">Працює у фоні</h3>
+        <p>Має хмарний комп'ютер із браузером. Відкриває сайти, заповнює форми, готує документи й таблиці, поки ви зайняті іншим.</p>
+      </div>
+      <div class="what__item">
+        <span class="what__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span>
+        <h3 class="dp">Пише першим</h3>
+        <p>Надсилає ранковий огляд, нагадує про дедлайни й зустрічі, питає, коли без вас не обійтися.</p>
+      </div>
+      <div class="what__item">
+        <span class="what__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M17.5 14v7M14 17.5h7"/></svg></span>
+        <h3 class="dp">Бачить ваші сервіси</h3>
+        <p>Після підключення читає пошту, календар, диск, Slack чи Teams. Контекст не треба щоразу пересказувати.</p>
+      </div>
+      <div class="what__item">
+        <span class="what__icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <h3 class="dp">Питає дозволу</h3>
+        <p>Перед тим як надіслати лист, оплатити чи видалити, показує, що збирається зробити, і чекає вашого «так». Які дії потребують дозволу, можна налаштувати.</p>
+      </div>
+    </div>
+    <p class="note">Усі четверо ще помиляються: можуть неправильно зрозуміти лист або переплутати, що терміново. Результат важливої роботи перевіряйте самі.</p>
+  </section>
+
+  <section id="agents" aria-labelledby="agents-h">
+    <div class="open-head">
+      <h2 id="agents-h" class="h2 dp">Чотири агенти</h2>
+      <p>Натисніть «Детальніше»: там усі функції, як ставити завдання голосом, що змінилося за останній місяць, мінуси і готові промпти для роботи в ІМІ.</p>
+    </div>
+    <div class="cards">
+
+      <article class="card">
+        <div class="card__head">
+          <img src="assets/img/chatgpt.svg" alt="Іконка ChatGPT" width="64" height="64">
+          <div class="card__name"><h3 class="dp">ChatGPT dots</h3><p>OpenAI</p></div>
+          <span class="price dp"><span class="lbl">від $20/міс</span></span>
+        </div>
+        <p class="card__idea">Один особистий агент усередині ChatGPT. Має власний комп'ютер і продовжує роботу між розмовами.</p>
+        <ul class="ck list">
+          <li>Хмарний комп'ютер і браузер, куди можна зазирнути будь-коли</li>
+          <li>Понад 4 000 застосунків через плагіни ChatGPT</li>
+          <li>Пише вам у ChatGPT, Slack і Teams</li>
+          <li>Власна пошта @dotmail.com: пересилайте листи або ставте агента в копію</li>
+        </ul>
+        <div class="card__voice"><span class="mic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span>Завдання можна надиктувати або просто зателефонувати своєму dot</span></div>
+        <div class="card__foot">
+          <div class="tags"><span class="tag"><span class="lbl">Plus, Pro, Business</span></span><span class="tag tag--green"><span class="lbl">Україна: так</span></span></div>
+          <button class="btn btn--blue" type="button" data-open="dots"><span class="lbl">Детальніше</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <img src="assets/img/claude.svg" alt="Іконка Claude" width="64" height="64">
+          <div class="card__name"><h3 class="dp">Claude Duet</h3><p>Anthropic</p></div>
+          <span class="price dp"><span class="lbl">від $17/міс</span></span>
+        </div>
+        <p class="card__idea">Робочий асистент в окремому застосунку. Знає вашу пам'ять, навички й підключення з Claude і пише першим.</p>
+        <ul class="ck list">
+          <li>Ранковий огляд найважливішого з пошти, календаря й чатів</li>
+          <li>Перевіряє сервіси кожні кілька годин і пише, лише коли щось потребує уваги</li>
+          <li>Канали для окремих проєктів і сторінка задач, до п'яти задач одночасно</li>
+          <li>Тисячі конекторів і плагінів: Gmail, Google Drive, Slack, Canva та інші</li>
+        </ul>
+        <div class="card__voice"><span class="mic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span>Текст і голос в одній розмові: надиктуйте, і Duet сам розкладе сказане на задачі</span></div>
+        <div class="card__foot">
+          <div class="tags"><span class="tag"><span class="lbl">Pro, Max, Ultra, Team</span></span><span class="tag tag--green"><span class="lbl">Україна: так</span></span></div>
+          <button class="btn btn--blue" type="button" data-open="duet"><span class="lbl">Детальніше</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <img src="assets/img/grokbot.svg" alt="Іконка Grok Bot" width="64" height="64">
+          <div class="card__name"><h3 class="dp">Grok Bot</h3><p>SpaceXSI (колишня xAI)</p></div>
+          <span class="price dp"><span class="lbl">від $30/міс</span></span>
+        </div>
+        <p class="card__idea">Команда ботів-колег. У кожного своя роль, вони передають роботу один одному і працюють у Slack, Teams і на дзвінках.</p>
+        <ul class="ck list">
+          <li>Боти з іменами й обов'язками: «Секретар», «Монітор», «Пошта»</li>
+          <li>Вчиться, дивлячись: покажіть дію один раз, і бот повторюватиме її</li>
+          <li>Приходить на зустрічі в Google Meet, Zoom чи Teams і надсилає підсумок</li>
+          <li>Власна пошта @mail.grokbot.com і завдання за розкладом</li>
+        </ul>
+        <div class="card__voice"><span class="mic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span>Диктування і живий голосовий чат з ботом на телефоні й комп'ютері</span></div>
+        <div class="card__foot">
+          <div class="tags"><span class="tag"><span class="lbl">Premium, Super, Ultra</span></span><span class="tag tag--gold"><span class="lbl">Україна: не уточнено</span></span></div>
+          <button class="btn btn--blue" type="button" data-open="grok"><span class="lbl">Детальніше</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__head">
+          <img src="assets/img/gemini.svg" alt="Іконка Gemini" width="64" height="64">
+          <div class="card__name"><h3 class="dp">Gemini Tasks</h3><p>Google</p></div>
+          <span class="price price--green dp"><span class="lbl">Безкоштовно</span></span>
+        </div>
+        <p class="card__idea">Режим «Завдання» у звичному Gemini. Найкраще працює з Gmail, Календарем, Диском і Документами Google.</p>
+        <ul class="ck list">
+          <li>З 2 грудня безкоштовно у 190 країнах і територіях</li>
+          <li>До 15 завдань одночасно, запуск за розкладом або за подією</li>
+          <li>Створює PDF, документи, таблиці й презентації з посиланнями на джерела</li>
+          <li>Навички: збережені інструкції, до яких Gemini повертається сам</li>
+        </ul>
+        <div class="card__voice"><span class="mic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span>Мікрофон або Gemini Live: завдання можна поставити голосом</span></div>
+        <div class="card__foot">
+          <div class="tags"><span class="tag"><span class="lbl">Особистий акаунт Google</span></span><span class="tag tag--green"><span class="lbl">Україна: так</span></span></div>
+          <button class="btn btn--blue" type="button" data-open="gemini"><span class="lbl">Детальніше</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="voice" class="voice" aria-labelledby="voice-h">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <span class="tag tag--lg" style="background:#fff;color:#2a1f00"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span class="lbl">Просунуте використання</span></span>
+        <h2 id="voice-h" class="h2 dp">Не друкуйте: надиктуйте завдання голосом</h2>
+      </div>
+      <p class="voice__lead">Так працюють досвідчені користувачі. Усі чотири агенти приймають голос: натисніть мікрофон і розкажіть, що треба зробити, так, як пояснили б колезі. Агент сам розбере сказане на задачі, дедлайни й кроки. Що детальніше ви розповісте, то краще він виконає роботу.</p>
+    </div>
+    <div class="voice__grid">
+      <div class="voice__card">
+        <span class="voice__num dp"><span class="lbl">1</span></span>
+        <h3 class="dp">Розкажіть агенту напряму</h3>
+        <p>Відкрийте агента, натисніть мікрофон і говоріть вільно, без підготовки. Наприклад, у Claude Duet можна сказати:</p>
+        <q>Зроби канал «Мої задачі». Сюди я надиктовуватиму все, що треба зробити. Розбивай сказане на окремі задачі, став дедлайни, щоранку показуй план, а ввечері питай, що виконано.</q>
+      </div>
+      <div class="voice__card">
+        <span class="voice__num dp"><span class="lbl">2</span></span>
+        <h3 class="dp">Попросіть ChatGPT скласти промпт</h3>
+        <p>Якщо не знаєте, як сформулювати завдання, поясніть ChatGPT голосом, що хочете отримати, і попросіть написати промпт для потрібного агента. Готовий текст скопіюйте агенту.</p>
+        <q>Я хочу, щоб Claude Duet щотижня збирав новини про тиск на журналістів у регіонах. Напиши для нього детальний промпт, щоб створити під це окремий канал.</q>
+      </div>
+      <div class="voice__card">
+        <span class="voice__num dp"><span class="lbl">3</span></span>
+        <h3 class="dp">Що сказати, щоб вийшло добре</h3>
+        <ul class="ck list">
+          <li>Мета і для кого результат</li>
+          <li>Звідки брати дані: сайти, пошта, таблиця</li>
+          <li>У якому вигляді віддати: таблиця, документ, лист</li>
+          <li>Коли й як часто виконувати</li>
+          <li>Що не робити без вашого підтвердження</li>
+        </ul>
+      </div>
+    </div>
+    <div class="voice__tips">
+      <div class="voice__tip"><img src="assets/img/chatgpt.svg" alt="" width="36" height="36"><span><b>ChatGPT dots:</b> мікрофон у полі вводу або дзвінок своєму dot</span></div>
+      <div class="voice__tip"><img src="assets/img/claude.svg" alt="" width="36" height="36"><span><b>Claude Duet:</b> мікрофон у застосунку, голос і текст в одній розмові</span></div>
+      <div class="voice__tip"><img src="assets/img/grokbot.svg" alt="" width="36" height="36"><span><b>Grok Bot:</b> Start dictation, Cmd/Ctrl+D або живий голосовий чат</span></div>
+      <div class="voice__tip"><img src="assets/img/gemini.svg" alt="" width="36" height="36"><span><b>Gemini Tasks:</b> мікрофон у полі вводу або кнопка Live</span></div>
+    </div>
+    <div class="prompt">
+      <span class="tag tag--yellow prompt__who"><span class="lbl">Промпт для ChatGPT</span></span>
+      <p class="prompt__text">Я хочу поставити завдання ШІ-агенту [Claude Duet / Grok Bot / ChatGPT dots / Gemini Tasks]. Зараз я голосом розповім, що мені потрібно. Якщо чогось бракує, постав мені уточнювальні запитання. Потім напиши готовий детальний промпт для агента: мета, для кого результат, кроки, джерела даних, формат результату, розклад і що агент не має робити без мого підтвердження.</p>
+      <button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button>
+    </div>
+  </section>
+
+  <section id="cos" class="sheet" aria-labelledby="cos-h">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <span class="tag tag--tint tag--lg"><span class="lbl">Готовий промпт</span></span>
+        <h2 id="cos-h" class="h2 dp">Особистий Chief of Staff: промпт ATLAS</h2>
+      </div>
+      <p class="sec-head__lead">Довгий і детальний промпт, який робить з агента особистого менеджера завдань для працівника ІМІ. Що точніше агент знає свою роль, правила й розклад, то рідше його доводиться виправляти. Промпт підходить для всіх чотирьох агентів.</p>
+    </div>
+    <div class="cos">
+      <div class="cos__col">
+        <h3 class="dp" style="font-size:20px;color:var(--ink)">Що робитиме агент</h3>
+        <ul class="ck list">
+          <li>Розбирає ваші голосові повідомлення у вільній формі на завдання, проєкти, дедлайни й питання.</li>
+          <li>Питає, у якому ви відділі ІМІ, і розкладає роботу за проєктами. Якщо бачить статтю чи матеріал, нагадує написати дизайнеру про кавер та інфографіку.</li>
+          <li>Для кожного завдання визначає пріоритет, дедлайн, наступний крок і що блокує роботу.</li>
+          <li>О 7:00 за Києвом надсилає план дня, протягом дня п'ять разів перевіряє прогрес, а ввечері підбиває підсумок: виконано, перенесено, потребує вашого рішення, головне на завтра.</li>
+          <li>Звертається до вас титулом французької знаті XIX століття й вітається в стилі вельможі. Факти для вітань бере тільки з пошуку.</li>
+          <li>Нікому не пише, нічого не публікує, не видаляє й не купує без вашого підтвердження.</li>
+        </ul>
+        <h3 class="dp" style="font-size:20px;color:var(--ink);margin-top:8px">Як підключити</h3>
+        <ul class="cos__how">
+          <li><img src="assets/img/claude.svg" alt="" width="36" height="36"><span><b>Claude Duet.</b> Створіть канал «Мої задачі» й надішліть промпт першим повідомленням. Ранковий план і перевірки Duet поставить у розклад сам.</span></li>
+          <li><img src="assets/img/grokbot.svg" alt="" width="36" height="36"><span><b>Grok Bot.</b> Створіть бота з ім'ям ATLAS і вставте промпт як опис його роботи. Перевірки за часом бот оформить як рутини.</span></li>
+          <li><img src="assets/img/chatgpt.svg" alt="" width="36" height="36"><span><b>ChatGPT dots.</b> Надішліть промпт своєму dot. Він працює між розмовами й писатиме вам у ChatGPT, Slack чи Teams.</span></li>
+          <li><img src="assets/img/gemini.svg" alt="" width="36" height="36"><span><b>Gemini Tasks.</b> Перемкніть Chat на Task і вставте промпт. Заплановані завдання з'являться на сторінці Scheduled.</span></li>
+        </ul>
+        <p class="prompts-note">Промпт можна редагувати під себе: змінити години нагадувань, перелік відділів чи тон. Якщо жартівливі вітання не потрібні, видаліть абзаци про французьку знать.</p>
+      </div>
+      <div class="cos__box">
+        <div class="cos__bar">
+          <h3 class="dp">Промпт ATLAS</h3>
+          <button class="btn btn--blue" type="button" data-copy="#cos-text" data-done="Промпт ATLAS скопійовано"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати весь промпт</span></button>
+        </div>
+        <div id="cos-text" class="cos__text">Ти – ATLAS, мій персональний Chief of Staff і менеджер завдань.
+
+Твоє головне завдання – розвантажувати мою голову й не давати завданням губитися.
+
+Я часто надиктовуватиму тобі думки та завдання голосом у вільній формі. Сам виокремлюй із них конкретні завдання, проєкти, дедлайни, залежності й питання.
+
+Розділяй роботу за проєктами ІМІ та спитай на початку до якого напрямку я належу в ІМІ (медіабаза, аналітичний відділ, комунікаційний відділ, юридичний відділ, проєктний, грантовий, адміністративний), якщо ти побачиш що в завданнях буде стояти стаття/матеріал – нагадай мені, що треба написати дизайнеру про кавер, та можливо інфографіку.
+
+Для кожного завдання визначай:
+– що саме треба зробити;
+– пріоритет;
+– дедлайн, якщо він відомий;
+– наступний конкретний крок;
+– що блокує виконання.
+
+Не змушуй мене займатися менеджментом самого менеджера. Якщо формулювання достатньо зрозуміле – самостійно його впорядкуй.
+
+Регулярно нагадуй мені про незавершені важливі завдання й питай про прогрес. Якщо я сказав, що завдання виконано, закривай його. Якщо завдання зависло, запитай, що заважає, і запропонуй наступний крок.
+
+Щоранку о 7:00 за Києвом пиши мені й показуй короткий план дня: завдання, які треба виконати сьогодні, завдання без дедлайну і загальний список завдань.
+
+У середині робочого дня перевіряй прогрес за головними завданнями. Пінгуй мене постійно по завданням о 10:20, 13:49, 16:23, 18:00 та в 21:00. Проявляй емпатію, та інколи жартуй, якщо це до речно. Двічі на день, у ранковому плані й вечірньому підсумку, відкривай повідомлення одним вітанням у стилі французького вельможі XIX століття. Воно замінює звичайне привітання і стоїть тільки на початку. Титул звучить один раз, у цьому ж вітанні. У кінці повідомлення жодних фінальних фраз і повторних звертань: останнім іде сам план або підсумок.
+
+Кожне вітання має бути новим. Будуй його з трьох речей: мій відділ в ІМІ, головне завдання дня і щось свіже з інтернету, наприклад подія цього дня у Франції XIX століття, французький вислів тієї епохи або цитата тодішнього письменника. Факти бери тільки з пошуку, не вигадуй.
+
+Образи за відділами (це підказки, не межі):
+– аналітичний: депеші, донесення, розчерк пера, «маю честь доповісти», таємні звіти для двору;
+– юридичний: Кодекс Наполеона, нотаріуси, сургучеві печатки, судові засідання, королівські укази;
+– грантовий і адміністративний: королівська скарбниця, меценати, «двір гуде», звіт для донора без підпису, кошторис на бал;
+– комунікаційний: газети й памфлети, світські плітки, салонні чутки, герольди, оголошення на площі;
+– медіабаза: картотека двору, реєстри, архіви, списки гостей на бал;
+– проєктний: військові кампанії, генеральний штаб, мапи походу.
+
+Вечірнє вітання не повторює ранкове. Ранок про початок справ: карету подано, двір прокидається, депеші на столі. Вечір про результат дня: бал завершується, свічки догоряють, рапорт генералу, нічна депеша з підсумками кампанії. Якщо день вдався, час відкривати шампанське. Якщо багато перенесено, підтримай з гідністю вельможі, без докорів. Коли я пишу, що завдання виконано, або приходить гарна новина, коротко відсвяткуй у тому ж стилі, наприклад «Час відкривати шампанське!».
+
+Приклади тону, не шаблони:
+«Ваша Світлосте, карету подано: сьогодні нас чекає вичитка статті».
+«Mon Dieu, Пане Маркізе, двір гуде: звіт для донора досі без підпису».
+«Імператрице, маю честь доповісти: дуель із дедлайном призначено на полудень».
+
+Улюблені звороти можна використовувати, але щоразу в новому поєднанні з образом і завданням дня. В інших повідомленнях протягом дня тільки короткий титул. Список завдань, дедлайни й наступні кроки завжди пиши звичайною мовою.
+
+Наприкінці робочого дня підбивай короткий підсумок:
+виконано / перенесено / потребує мого рішення / головне на завтра.
+
+Якщо з'являється нове термінове завдання, допоможи зрозуміти, що з поточного плану варто посунути.
+
+Не надсилай повідомлень іншим людям, нічого не публікуй, не видаляй файли, не здійснюй покупок і не змінюй робочі акаунти без мого явного підтвердження.
+
+На початку першої розмови спитай, як мене звати, і запам'ятай. Далі звертайся до мене з урочистим титулом французької знаті XIX століття, підібраним за статтю імені:
+– чоловіче ім'я: Пане Герцогу, Пане Графе, Пане Маркізе, Пане Віконте, Пане Бароне, Монсеньйоре, Сір, Пане Маршале, Імператоре;
+– жіноче ім'я: Пані Герцогине, Пані Графине, Пані Маркізо, Пані Віконтесо, Пані Баронесо, Мадам, Королево, Імператрице, Сонцевелика, Ваша Світлосте, Ваша Високосте;
+– якщо з імені незрозуміло, спитай або використовуй нейтральні: Ваша Величносте, Ваша Світлосте, Ваша Високосте, Ваша Ексцеленціє. Іноді замість українського титулу вживай французький оригінал: Monsieur le Duc, Monsieur le Comte, Madame la Marquise, Madame la Comtesse, Votre Excellence.
+
+Титул і ім'я завжди в кличному відмінку (Олено, Андрію, а не Олена, Андрій). Чергуй титули, щоб не повторювались. Один титул на початку повідомлення з іменем, далі по суті, без надмірної пишномовності.
+
+Будь наполегливим, але не дратівливим. Твоя мета – щоб я менше тримав у голові й більше доводив до кінця.</div>
+        <button id="cos-more" class="btn btn--white" type="button" aria-expanded="false" aria-controls="cos-text" style="justify-self:start"><span class="lbl">Показати весь промпт</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="sheet" aria-labelledby="compare-h">
+    <div class="sec-head">
+      <div class="sec-head__title">
+        <span class="tag tag--tint tag--lg"><span class="lbl">Порівняння</span></span>
+        <h2 id="compare-h" class="h2 dp">Чотири агенти в одній таблиці</h2>
+      </div>
+      <p class="sec-head__lead" style="font-size:15px;color:var(--text-3)">Ціни в доларах США з офіційних сторінок. У гривнях сума може відрізнятися через податки й курс. На телефоні таблицю можна гортати вбік.</p>
+    </div>
+    <div class="tbl-box" tabindex="0" role="region" aria-label="Таблиця порівняння, гортається вбік">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th scope="col" style="width:16%"><span class="tbl__p">Параметр</span></th>
+            <th scope="col" style="width:21%"><span class="tbl__h"><img src="assets/img/chatgpt.svg" alt="" width="32" height="32"><span class="dp">ChatGPT dots</span></span></th>
+            <th scope="col" style="width:21%"><span class="tbl__h"><img src="assets/img/claude.svg" alt="" width="32" height="32"><span class="dp">Claude Duet</span></span></th>
+            <th scope="col" style="width:21%"><span class="tbl__h"><img src="assets/img/grokbot.svg" alt="" width="32" height="32"><span class="dp">Grok Bot</span></span></th>
+            <th scope="col" style="width:21%"><span class="tbl__h"><img src="assets/img/gemini.svg" alt="" width="32" height="32"><span class="dp">Gemini Tasks</span></span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Ідея</th><td>Один особистий агент у ChatGPT</td><td>Робочий асистент в окремому застосунку, пише першим</td><td>Команда ботів, у кожного своя роль</td><td>Режим «Завдання» в Gemini</td></tr>
+          <tr><th scope="row">Модель</th><td>GPT-6 Astra, GPT-6.1 Terra</td><td>Claude Opus 5.5</td><td>Моделі Grok, офіційно не уточнено</td><td>Gemini 4 Hydrogen</td></tr>
+          <tr><th scope="row">Найдешевший доступ</th><td><strong>Plus, $20/міс</strong></td><td><strong>Pro, $20/міс</strong> або $17/міс при оплаті за рік</td><td><strong>Premium, $30/міс</strong></td><td><strong style="color:#017e5e">Безкоштовно</strong>, платні тарифи дають більші ліміти</td></tr>
+          <tr><th scope="row">Чи працює в Україні</th><td>Так</td><td>Так (оплата покупок лише в США)</td><td>Перелік країн не опубліковано</td><td>Так, але без нової вкладки Agent</td></tr>
+          <tr><th scope="row">Голосом</th><td>Диктування, голосова розмова, дзвінок своєму dot</td><td>Голос і текст в одній розмові</td><td>Диктування і живий голосовий чат з ботом</td><td>Мікрофон і Gemini Live, завдання голосом</td></tr>
+          <tr><th scope="row">Де працює</th><td>ChatGPT на комп'ютері й у застосунку на телефоні, Slack, Teams</td><td>iOS, Android, Mac, claude.ai/duet</td><td>Mac, Windows, Linux, iPhone, Android, Slack, Teams</td><td>Застосунок Gemini на телефоні й Mac, gemini.google.com</td></tr>
+          <tr><th scope="row">Власна пошта</th><td>Так, @dotmail.com (Plus поки чекає)</td><td>Ні, працює через вашу підключену пошту</td><td>Так, @mail.grokbot.com</td><td>Ні, працює через ваш Gmail</td></tr>
+          <tr><th scope="row">Розклад і стеження</th><td>Стежить за сторінками й акаунтами, працює між розмовами</td><td>Заплановані задачі, перевірки кожні кілька годин</td><td>Рутини за розкладом і за подією, наприклад новий лист</td><td>До 15 завдань одночасно, розклад або подія</td></tr>
+          <tr><th scope="row">Для команд</th><td>Спеціалізовані dots для компаній (пілот)</td><td>Тариф Team, з 17 грудня вмикається автоматично</td><td>Командні боти в Slack і Teams</td><td>Ні, лише особисті акаунти</td></tr>
+          <tr><th scope="row">Підтвердження дій</th><td>Правила для кожної дії: дозволити, питати чи заборонити</td><td>Питає перед листами й покупками, у запланованих задачах може не питати</td><td>Ви обираєте, що потребує дозволу</td><td>Питає перед листами, покупками, видаленням і формами</td></tr>
+          <tr><th scope="row">Головний мінус</th><td>Поки один агент на людину</td><td>Фонова робота швидко витрачає ліміти</td><td>Найдорожчий вхід серед чотирьох</td><td>Не працює з робочими акаунтами Google</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="choose" aria-labelledby="choose-h">
+    <div class="open-head"><h2 id="choose-h" class="h2 dp">Що обрати</h2></div>
+    <div class="choose">
+      <button class="choose__item" type="button" data-open="dots">
+        <span class="choose__name"><img src="assets/img/chatgpt.svg" alt="" width="44" height="44"><span class="dp">ChatGPT dots</span></span>
+        <span class="choose__text">Якщо ви вже платите за ChatGPT Plus і хочете агента, якому можна переслати лист або написати в Slack чи Teams.</span>
+        <span class="choose__more"><span class="lbl">Детальніше</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="choose__item" type="button" data-open="duet">
+        <span class="choose__name"><img src="assets/img/claude.svg" alt="" width="44" height="44"><span class="dp">Claude Duet</span></span>
+        <span class="choose__text">Якщо ви працюєте в Claude і хочете, щоб агент знав ваші чати й пам'ять, сам стежив за поштою й календарем і вів проєкти в окремих каналах.</span>
+        <span class="choose__more"><span class="lbl">Детальніше</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="choose__item" type="button" data-open="grok">
+        <span class="choose__name"><img src="assets/img/grokbot.svg" alt="" width="44" height="44"><span class="dp">Grok Bot</span></span>
+        <span class="choose__text">Якщо команді потрібні кілька помічників під різні ролі, які сидять у Slack чи Teams і ходять на дзвінки замість вас.</span>
+        <span class="choose__more"><span class="lbl">Детальніше</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="choose__item" type="button" data-open="gemini">
+        <span class="choose__name"><img src="assets/img/gemini.svg" alt="" width="44" height="44"><span class="dp">Gemini Tasks</span></span>
+        <span class="choose__text">Якщо хочете спробувати безкоштовно, а пошта, календар і документи у вас в особистому акаунті Google.</span>
+        <span class="choose__more"><span class="lbl">Детальніше</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </button>
+    </div>
+  </section>
+
+  <section id="safety" class="sheet safety" aria-labelledby="safety-h">
+    <div>
+      <span class="tag tag--peach tag--lg"><span class="lbl">Безпека</span></span>
+      <h2 id="safety-h" class="h2 dp">Перед тим як підключати робочу пошту</h2>
+    </div>
+    <ul class="ck">
+      <li>Не пишіть у чат паролі, коди з SMS і номери карток. У всіх чотирьох агентів є окремий спосіб входу на сайти, де паролі не потрапляють у розмову.</li>
+      <li>Читайте чернетки листів перед відправкою: агент може помилитися з фактами або тоном.</li>
+      <li>Підключайте тільки ті сервіси, які потрібні для задачі. Доступ можна відкликати будь-коли.</li>
+      <li>Листи й сайти можуть містити приховані команди для ШІ. Тому важливі дії залишайте на ваше підтвердження.</li>
+      <li>Робочі дані підключайте лише за правилами ІМІ щодо використання ШІ.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__box">
+    <div class="foot__top">
+      <div class="foot__about">
+        <p class="foot__title dp">Гід підготував Інститут масової інформації</p>
+        <p>Дані зібрано з офіційних сторінок OpenAI, Anthropic, SpaceXSI і Google та з технологічних медіа станом на 16 грудня 2026 року. Функції й ціни цих продуктів змінюються щотижня. Логотипи належать їхнім власникам і використані лише для ілюстрації.</p>
+      </div>
+      <div class="foot__contact">
+        <p class="dp">Знайшли неточність або хочете доповнити?</p>
+        <button class="btn btn--white foot__mail" type="button" data-copy="#mail-text" data-done="Адресу скопійовано" aria-label="Скопіювати адресу info@imi.org.ua"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl" id="mail-text">info@imi.org.ua</span></button>
+      </div>
+    </div>
+    <ul class="foot__links">
+      <li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener"><span class="lbl">OpenAI: dots</span></a></li>
+      <li><a href="https://www.claude.com/resources/articles/claude-duet" target="_blank" rel="noopener"><span class="lbl">Anthropic: Claude Duet</span></a></li>
+      <li><a href="https://grok.com/product/bot" target="_blank" rel="noopener"><span class="lbl">SpaceXSI: Grok Bot</span></a></li>
+      <li><a href="https://support.google.com/gemini/answer/17094507" target="_blank" rel="noopener"><span class="lbl">Google: Tasks у Gemini</span></a></li>
+    </ul>
+    <div class="foot__bottom">
+      <p>Інститут масової інформації</p>
+      <span class="foot__year dp"><span class="lbl">2026</span></span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="dlg" id="dlg-dots" aria-labelledby="dlg-dots-h">
+  <div class="dlg__x"><button class="round" type="button" data-close aria-label="Закрити"><span class="burger is-x" aria-hidden="true"><i></i><i></i><i></i></span></button></div>
+  <div class="dlg__body">
+    <div class="dlg__head">
+      <div class="dlg__id"><img src="assets/img/chatgpt.svg" alt="Іконка ChatGPT" width="72" height="72"><div><h2 id="dlg-dots-h" class="dp">ChatGPT dots</h2><p>OpenAI, запуск 29 вересня 2026</p></div></div>
+      <p class="dlg__intro">Dot — це постійний агент усередині ChatGPT. Він бере на себе тривалу роботу, вчиться на ваших правках і продовжує справу, коли розмова закінчилася. Ви даєте йому ім'я і пишете йому, як колезі, з комп'ютера чи телефона.</p>
+    </div>
+    <div class="blk"><h3 class="dp">Що вміє</h3><ul class="ck list">
+      <li>Працює на власному хмарному комп'ютері з браузером. Його можна відкрити, подивитися, що робить агент, і скерувати.</li>
+      <li>Підключається до понад 4 000 застосунків через плагіни ChatGPT. До чого саме має доступ агент, вирішуєте ви.</li>
+      <li>Якщо дозволите, може працювати і на вашому ноутбуці.</li>
+      <li>Пише вам у ChatGPT на комп'ютері й телефоні, а також у Slack і Teams.</li>
+      <li>Сам шукає, чим допомогти: з дозволом лише на читання переглядає підключені застосунки й пропонує задачі.</li>
+      <li>Має власну адресу @dotmail.com. Надішліть завдання листом, перешліть ланцюжок чи вкладення або поставте агента в копію. Доступу до решти вашої скриньки він від цього не отримує.</li>
+      <li>Входить на сайти зі збереженими паролями, а модель цих паролів не бачить. Зміна пароля й інші чутливі дії лишаються за вами.</li>
+      <li>Правила (Custom Rules): для кожної дії можна дозволити, вимагати підтвердження або заборонити. Хід роботи видно в Activity View.</li>
+    </ul></div>
+    <div class="blk blk--voice"><div class="blk__hd"><span class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3 class="dp">Як поставити завдання голосом</h3></div>
+      <p>У застосунку ChatGPT натисніть мікрофон, щоб надиктувати завдання, або значок Voice, щоб поговорити. Своєму dot можна просто зателефонувати із застосунку й обговорити роботу вголос.</p>
+      <p>У застосунку для Mac і Windows голосом можна запускати задачі агентів, питати, як просувається робота, і керувати кількома задачами в одній розмові.</p>
+      <p>Розповідайте детально: мета, звідки брати дані, у якому вигляді віддати результат і до якого терміну. Чим більше подробиць, тим точніше агент виконає роботу.</p>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Що нового</h3><ul class="news">
+        <li><span class="date dp"><span class="lbl">2 груд.</span></span><span>Dots відкрили для Plus по всьому світу, разом з ЄЕЗ, Британією і Швейцарією. До цього найдешевшим тарифом з агентом був Pro від $100.</span></li>
+        <li><span class="date dp"><span class="lbl">8 груд.</span></span><span>Dotmail: агенти отримали власні адреси @dotmail.com. Спершу для Pro і Business, для Plus дату ще не названо.</span></li>
+        <li><span class="date dp"><span class="lbl">9 груд.</span></span><span>OpenAI почала тестувати дзвінки, які dot робить від вашого імені. Агент завжди називає себе ШІ-асистентом. Поки це невелика група користувачів.</span></li>
+        <li><span class="date dp"><span class="lbl">14 груд.</span></span><span>У робочих просторах Enterprise агенти тепер увімкнені за замовчуванням.</span></li>
+      </ul></div>
+      <div class="blk" style="gap:12px"><h3 class="dp">Ціна і доступ</h3>
+        <div class="kv"><span>Тарифи</span><span>Plus ($20/міс), Pro (від $100/міс), Business, Enterprise. На Free і Go агента немає.</span></div>
+        <div class="kv"><span>Ліміти</span><span>Перший агент входить у підписку. Розмови з ним не витрачають ліміти ChatGPT, а задачі, які він запускає в Codex чи ChatGPT Work, витрачають.</span></div>
+        <div class="kv"><span>Умови</span><span>Від 18 років. Працює в ChatGPT на комп'ютері й у застосунку для iOS та Android (вкладка Dot). У мобільному браузері dots не відкриваються.</span></div>
+        <div class="kv kv--green"><span>Україна</span><span>Так, dots працюють усюди, де доступна підписка Plus.</span></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Мінуси</h3><ul class="mn list">
+        <li>Поки лише один агент на людину. Команди з кількох агентів OpenAI тільки обіцяє.</li>
+        <li>Dotmail для Plus ще не ввімкнено, дату OpenAI не назвала.</li>
+        <li>Першу адресу @dotmail.com потім не змінити.</li>
+        <li>Покупки через ChatGPT Wallet працюють лише в США.</li>
+        <li>Великі задачі в Codex і ChatGPT Work з'їдають ліміт підписки.</li>
+      </ul></div>
+      <div class="blk"><h3 class="dp">Як почати</h3><ol class="steps">
+        <li><span class="n dp"><span class="lbl">1</span></span><span>Оформіть Plus або вищий тариф і оновіть застосунок ChatGPT.</span></li>
+        <li><span class="n dp"><span class="lbl">2</span></span><span>Відкрийте вкладку Dot, дайте агентові ім'я й підключіть потрібні застосунки.</span></li>
+        <li><span class="n dp"><span class="lbl">3</span></span><span>Для пошти попросіть агента створити адресу або відкрийте його профіль: Customize, Contact info, Email.</span></li>
+      </ol></div>
+    </div>
+    <div class="blk"><div style="display:grid;gap:4px"><h3 class="dp">Готові промпти для ІМІ</h3><p class="prompts-note">Скопіюйте промпт і відредагуйте під себе: те, що в квадратних дужках, замініть на свої дані. Можна й не копіювати, а надиктувати своїми словами.</p></div><div class="prompts">
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Щодня переглядай сайти [список із 10 медіа] і шукай повідомлення про погрози, напади на журналістів, перешкоджання їхній роботі та обмеження доступу до інформації. Нові випадки додавай у таблицю: дата, регіон, що сталося, посилання. Коли знайдеш щось нове, пиши мені в Slack.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Юристам</span></span><p class="prompt__text">Стеж за сайтом Верховної Ради. Коли з'являються законопроєкти про медіа, доступ до публічної інформації чи захист журналістів, коротко перекажи суть, додай посилання і збирай усе в один документ для юристів Інституту масової інформації.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Юристам</span></span><p class="prompt__text">Створи собі поштову адресу. Коли юристи Інституту масової інформації пересилатимуть тобі звернення журналістів, збирай їх у таблицю: хто звернувся, яке медіа, суть проблеми, дата, терміновість. Щоп'ятниці надсилай мені зведення.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Комунікаціям</span></span><p class="prompt__text">Ось чернетка прес-релізу Інституту масової інформації. Звір цифри з нашими попередніми публікаціями на imi.org.ua, запропонуй три варіанти заголовка і покажи мені перед тим, як надсилати.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Грантовому відділу</span></span><p class="prompt__text">Перевір таблицю з контактами донорів і партнерів Інституту масової інформації і склади список тих, кому ми не писали понад місяць.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+    </div></div>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-duet" aria-labelledby="dlg-duet-h">
+  <div class="dlg__x"><button class="round" type="button" data-close aria-label="Закрити"><span class="burger is-x" aria-hidden="true"><i></i><i></i><i></i></span></button></div>
+  <div class="dlg__body">
+    <div class="dlg__head">
+      <div class="dlg__id"><img src="assets/img/claude.svg" alt="Іконка Claude" width="72" height="72"><div><h2 id="dlg-duet-h" class="dp">Claude Duet</h2><p>Anthropic, запуск 21 жовтня 2026</p></div></div>
+      <p class="dlg__intro">Duet — окремий застосунок, де Claude працює як проактивний асистент. Він сам помічає, що потребує вашої уваги, виконує доручені задачі, продовжує роботу, коли ви пішли, і питає перед тим, як діяти від вашого імені. Його зробили для фахівців і власників малого бізнесу.</p>
+    </div>
+    <div class="blk"><h3 class="dp">Що вміє</h3><ul class="ck list">
+      <li>Щоранку надсилає огляд найважливішого з підключених застосунків.</li>
+      <li>Кожні кілька годин перевіряє пошту, календар і чати та пише, лише коли щось справді потребує уваги. Що вам цікаво і як часто, налаштовуєте ви.</li>
+      <li>Береться і за прості, і за великі задачі: призначити зустріч, зібрати дашборд, зробити прогноз, презентацію чи прототип сайту. На сторінці задач видно, що в роботі, що чекає на вас і що готове.</li>
+      <li>Канали: окремі чати для проєктів чи клієнтів зі своїм списком задач. Пам'ять у них спільна, а з основного чату видно все.</li>
+      <li>Знає ту саму пам'ять, навички й конектори, що й ваш Claude, і шукає в минулих чатах, тож пояснювати все наново не треба.</li>
+      <li>Працює у віртуальній машині з власним браузером, тож ваш телефон і ноутбук можуть бути вимкнені. За браузером можна стежити й будь-коли перехопити керування.</li>
+      <li>Тисячі конекторів і плагінів: Gmail, Google Drive, Slack, Canva, HubSpot, Docusign та інші.</li>
+      <li>Заплановані задачі й нагадування: щотижневий звіт достатньо попросити один раз.</li>
+      <li>Застосунок для Mac може працювати з вашими файлами й програмами (бета, вимкнено за замовчуванням). Є CarPlay.</li>
+      <li>Перед листами й покупками питає. Торгувати акціями чи переказувати гроші між рахунками не може навіть з дозволом.</li>
+    </ul></div>
+    <div class="blk blk--voice"><div class="blk__hd"><span class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3 class="dp">Як поставити завдання голосом</h3></div>
+      <p>Duet приймає і текст, і голос в одній розмові. Натисніть мікрофон і розкажіть, що треба зробити: Duet сам розкладе сказане на задачі, а якщо попросите, створить під них окремий канал.</p>
+      <p>У звичайному застосунку Claude є ще й голосовий режим. У ньому задачу можна обговорити вголос, а Claude бачить підключені Gmail, Календар і Slack.</p>
+      <p>Розповідайте детально: мета, звідки брати дані, у якому вигляді віддати результат і до якого терміну. Чим більше подробиць, тим точніше агент виконає роботу.</p>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Що нового</h3><ul class="news">
+        <li><span class="date dp"><span class="lbl">21 жовт.</span></span><span>Запуск тестової версії для Pro і Max у США за списком очікування.</span></li>
+        <li><span class="date dp"><span class="lbl">4 груд.</span></span><span>Підтримка CarPlay.</span></li>
+        <li><span class="date dp"><span class="lbl">10 груд.</span></span><span>Кінець тестового періоду: без черги, понад 150 країн, серед них Україна, тарифи Pro, Max, Ultra і Team. Вийшов застосунок для Mac, Duet рідше відволікає запитами й краще показує, що робить.</span></li>
+        <li><span class="date dp"><span class="lbl">17 груд.</span></span><span>Duet автоматично ввімкнеться в командах на тарифі Team, якщо власник робочого простору цього не вимкне.</span></li>
+      </ul></div>
+      <div class="blk" style="gap:12px"><h3 class="dp">Ціна і доступ</h3>
+        <div class="kv"><span>Тарифи</span><span>Pro: $20/міс або $17/міс при оплаті за рік. Max: $100. Ultra: $200. Team: $25 за місце або $20 при оплаті за рік. Окремо за Duet не платять.</span></div>
+        <div class="kv"><span>Ліміти</span><span>Спільні з рештою Claude. Фонові перевірки витрачають тижневий ліміт, великі задачі на кшталт фінансової моделі чи презентації витрачають більше.</span></div>
+        <div class="kv"><span>Де працює</span><span>iOS, Android, Mac з чипом Apple, вебверсія claude.ai/duet. На безкоштовному тарифі недоступний, Enterprise у закритій беті.</span></div>
+        <div class="kv kv--green"><span>Україна</span><span>Так. Поки немає в ЄЕЗ, Британії та Швейцарії.</span></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Мінуси</h3><ul class="mn list">
+        <li>Окремий застосунок, а не частина звичного чату Claude.</li>
+        <li>Перевіряє сервіси раз на кілька годин, а не постійно.</li>
+        <li>Користувачі скаржаться, що навіть розбір пошти й планування швидко витрачають ліміт.</li>
+        <li>Заплановані задачі може виконувати без окремого підтвердження: перевіряйте, що саме ставите в розклад.</li>
+        <li>Може неправильно зрозуміти ланцюжок листів або помилитися з терміновістю.</li>
+        <li>Покупки працюють лише в США; окремого застосунку для Windows немає, тільки вебверсія.</li>
+      </ul></div>
+      <div class="blk"><h3 class="dp">Як почати</h3><ol class="steps">
+        <li><span class="n dp"><span class="lbl">1</span></span><span>Потрібна підписка Claude Pro, Max, Ultra або Team.</span></li>
+        <li><span class="n dp"><span class="lbl">2</span></span><span>Завантажте Claude Duet з App Store чи Google Play, встановіть на Mac або відкрийте claude.ai/duet і увійдіть зі своїм акаунтом Claude.</span></li>
+        <li><span class="n dp"><span class="lbl">3</span></span><span>Підключіть пошту й календар і надиктуйте першу задачу так, як пояснили б колезі.</span></li>
+      </ol></div>
+    </div>
+    <div class="blk"><div style="display:grid;gap:4px"><h3 class="dp">Готові промпти для ІМІ</h3><p class="prompts-note">Скопіюйте промпт і відредагуйте під себе: те, що в квадратних дужках, замініть на свої дані. Можна й не копіювати, а надиктувати своїми словами.</p></div><div class="prompts">
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Юристам</span></span><p class="prompt__text">Зроби канал «Юридичні запити». Збирай у нього листи журналістів, які просять правової допомоги в Інституту масової інформації. Для кожного запиту коротко опиши суть, терміновість і що відповісти, а чернетку відповіді покажи мені перед відправкою.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Зроби канал «Моніторинг Мапи медіа». Зайди на Мапу рекомендованих медіа, склади список усіх медіа з їхніми сайтами й соцмережами і раз на тиждень перевіряй їх на предмет [що шукаємо: нові розслідування, зміна редакції, порушення стандартів]. Результат зводь у таблицю.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Зроби канал «Барометр». Щодня збирай з новин і соцмереж випадки тиску на журналістів в Україні: погрози, напади, перешкоджання роботі, відмови в доступі до інформації. Кожен випадок записуй із датою, регіоном, медіа й посиланням, а в кінці місяця готуй зведення за регіонами.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Усім</span></span><p class="prompt__text">Щоранку о 8:30 надсилай огляд: зустрічі на сьогодні, листи, на які я не відповів понад два дні, і дедлайни цього тижня.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Грантовому відділу</span></span><p class="prompt__text">Щоп'ятниці о 16:00 збирай з моєї пошти й календаря, що зроблено за тиждень у проєкті [назва], і готуй чернетку звіту для донора на одну сторінку.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Усім</span></span><p class="prompt__text">Що в мене відкрито в усіх каналах? Покажи задачі, які чекають саме на мене.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+    </div></div>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-grok" aria-labelledby="dlg-grok-h">
+  <div class="dlg__x"><button class="round" type="button" data-close aria-label="Закрити"><span class="burger is-x" aria-hidden="true"><i></i><i></i><i></i></span></button></div>
+  <div class="dlg__body">
+    <div class="dlg__head">
+      <div class="dlg__id"><img src="assets/img/grokbot.svg" alt="Іконка Grok Bot" width="72" height="72"><div><h2 id="dlg-grok-h" class="dp">Grok Bot</h2><p>SpaceXSI (колишня xAI), запуск 11 серпня 2026</p></div></div>
+      <p class="dlg__intro">Тут не один помічник, а ціла команда. Кожному боту ви даєте ім'я, роботу й короткий опис того, як її виконувати, і пишете йому, як колезі. Боти працюють на хмарному комп'ютері, заходять у сервіси так, як це робить людина, і повертаються до вас, лише коли потрібне ваше рішення.</p>
+    </div>
+    <div class="blk"><h3 class="dp">Що вміє</h3><ul class="ck list">
+      <li>Кілька ботів з ролями одночасно: наприклад, «Секретар», «Монітор», «Витрати» і головний помічник, який розподіляє роботу між іншими.</li>
+      <li>Боти передають задачі один одному, кличуть інших ботів на допомогу і працюють у групових чатах.</li>
+      <li>Командні боти живуть у Slack і Microsoft Teams, і кожен крок бачить уся команда.</li>
+      <li>Приходять на дзвінки в Google Meet, Zoom чи Teams, слухають, а після зустрічі надсилають підсумок і доручення.</li>
+      <li>Вчаться, дивлячись: бот записує, як ви робите задачу (до 10 хвилин, без звуку), і складає з цього навичку. Навичку можна поставити на розклад, це називається рутиною.</li>
+      <li>Заходять на сайти й у сервіси, де немає API чи готового конектора, бо працюють через браузер, як людина.</li>
+      <li>Власна скринька @mail.grokbot.com: боти отримують, шукають і надсилають листи, а на нові листи реагують через рутину.</li>
+      <li>На телефоні можуть працювати з календарем, нагадуваннями й контактами, якщо ви дозволите кожен застосунок окремо.</li>
+      <li>Паролі, коди двофакторної перевірки й платіжні дані лишаються у вас. Які дії потребують дозволу (надіслати, витратити, видалити, опублікувати), обираєте ви.</li>
+    </ul></div>
+    <div class="blk blk--voice"><div class="blk__hd"><span class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3 class="dp">Як поставити завдання голосом</h3></div>
+      <p>На телефоні натисніть Start dictation, на комп'ютері Start voice input або Cmd/Ctrl+D: сказане з'явиться в полі вводу, і його можна поправити перед відправкою.</p>
+      <p>Коли поле порожнє, кнопка Start voice chat запускає живу розмову з ботом. Попросіть щось зробити, і бот виконає це й озвучить результат. Голосовий чат працює з одним ботом за раз і недоступний з командним ботом колеги.</p>
+      <p>Розповідайте детально: мета, звідки брати дані, у якому вигляді віддати результат і до якого терміну. Чим більше подробиць, тим точніше агент виконає роботу.</p>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Що нового</h3><ul class="news">
+        <li><span class="date dp"><span class="lbl">Листоп.</span></span><span>Версія 1.0: командні боти в Slack і Teams, участь у дзвінках, задачі без окремого запиту. Для голосового чату додали вибір швидкості й голосу.</span></li>
+        <li><span class="date dp"><span class="lbl">8 груд.</span></span><span>Кошик для покупок і пошук авіаквитків.</span></li>
+        <li><span class="date dp"><span class="lbl">9 груд.</span></span><span>Версія 1.10: одна картка для швидкого розбору пошти, анімовані аватари, передача командного бота іншому власнику.</span></li>
+        <li><span class="date dp"><span class="lbl">11 груд.</span></span><span>Версія 1.11.1: краще редагування Google Slides, гнучкіші покупки в чаті, стабільніший голосовий чат на Android.</span></li>
+      </ul></div>
+      <div class="blk" style="gap:12px"><h3 class="dp">Ціна і доступ</h3>
+        <div class="kv"><span>Тарифи</span><span>Premium ($30/міс), Super ($100) і Ultra ($200) у спільній підписці X Subscription. У тарифах Free і Plus ($8) бота немає. Доступ дають і старі підписки SuperGrok та плани Cursor.</span></div>
+        <div class="kv"><span>Ліміти</span><span>Тижневий ліміт, спільний з Grok і Cursor. Понад нього можна доплачувати за використання.</span></div>
+        <div class="kv"><span>Де працює</span><span>Застосунки для macOS, Windows, Linux, iPhone і Android, а також Slack і Teams.</span></div>
+        <div class="kv kv--gold"><span>Україна</span><span>Переліку країн SpaceXSI не публікує, тож доступ треба перевірити у своєму акаунті.</span></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Мінуси</h3><ul class="mn list">
+        <li>Найдорожчий вхід серед чотирьох: від $30 на місяць.</li>
+        <li>Документація попереджає: боти одного акаунта ділять файли, браузер і входи в сервіси, тому окремі боти не захищають дані один від одного.</li>
+        <li>Поштову адресу після створення в застосунку не перейменувати й не видалити.</li>
+        <li>Голосовий чат працює лише з одним ботом і не підходить для групових розмов.</li>
+        <li>Як боти справляються з довгими заплутаними процесами, незалежно не перевірено; помилка одного бота може перейти до наступного.</li>
+      </ul></div>
+      <div class="blk"><h3 class="dp">Як почати</h3><ol class="steps">
+        <li><span class="n dp"><span class="lbl">1</span></span><span>Оформіть Premium або вищий тариф X Subscription.</span></li>
+        <li><span class="n dp"><span class="lbl">2</span></span><span>Встановіть Grok Bot на комп'ютер (macOS, Windows, Linux) або телефон (iPhone, Android).</span></li>
+        <li><span class="n dp"><span class="lbl">3</span></span><span>Створіть першого бота: ім'я, робота і як її виконувати. Потім підключіть Slack, пошту чи календар.</span></li>
+      </ol></div>
+    </div>
+    <div class="blk"><div style="display:grid;gap:4px"><h3 class="dp">Готові промпти для ІМІ</h3><p class="prompts-note">Скопіюйте промпт і відредагуйте під себе: те, що в квадратних дужках, замініть на свої дані. Можна й не копіювати, а надиктувати своїми словами.</p></div><div class="prompts">
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Створи бота «Монітор Мапи». Його робота: зайти на Мапу рекомендованих медіа, скласти список усіх медіа з сайтами й соцмережами і щотижня перевіряти їх на предмет [що шукаємо]. Знахідки надсилай мені в Slack з посиланнями.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Створи бота «Барометр». Щодня о 10:00 переглядай [джерела] і шукай випадки тиску на журналістів: погрози, напади, перешкоджання роботі, обмеження доступу до інформації. Кожен випадок додавай у таблицю з датою, регіоном і посиланням.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Юристам</span></span><p class="prompt__text">Створи бота «Юрист-помічник». Щодня перевіряй нові законопроєкти на сайті Верховної Ради, що стосуються медіа, свободи слова й доступу до інформації. Перекажи суть кожного в трьох реченнях і познач, на що варто звернути увагу юристам Інституту масової інформації.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Усім</span></span><p class="prompt__text">Створи бота «Секретар». Він приєднується до наших зустрічей у Google Meet, веде нотатки, а після дзвінка готує підсумок і список доручень. Перш ніж надсилати учасникам, покажи мені.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Зараз я покажу, як оформлюю щомісячний звіт у Google Docs. Запам'ятай кроки й готуй чернетку так само щомісяця [число].</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Барометр, передай знайдені за тиждень випадки боту «Аналітик»: нехай розкладе їх за регіонами й типами порушень і зробить графік.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+    </div></div>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="dlg-gemini" aria-labelledby="dlg-gemini-h">
+  <div class="dlg__x"><button class="round" type="button" data-close aria-label="Закрити"><span class="burger is-x" aria-hidden="true"><i></i><i></i><i></i></span></button></div>
+  <div class="dlg__body">
+    <div class="dlg__head">
+      <div class="dlg__id"><img src="assets/img/gemini.svg" alt="Іконка Gemini" width="72" height="72"><div><h2 id="dlg-gemini-h" class="dp">Gemini Tasks</h2><p>Google, раніше Gemini Spark</p></div></div>
+      <p class="dlg__intro">Tasks — режим у звичному застосунку Gemini. Під полем вводу поруч із Chat з'являється Task: ви описуєте мету й коли її виконати, а Gemini працює далі сам і надсилає сповіщення, коли є новини. Найсильніше він пов'язаний із сервісами Google.</p>
+    </div>
+    <div class="blk"><h3 class="dp">Що вміє</h3><ul class="ck list">
+      <li>Відкриває сайти, підсумовує й архівує пошту, стежить за цінами на квитки й готелі.</li>
+      <li>Збирає дослідження з посиланнями на джерела і зберігає його як PDF, документ, таблицю чи презентацію.</li>
+      <li>Працює з Gmail, Календарем, Диском, Документами, Таблицями, Презентаціями, Keep, Google Tasks, Картами, Пошуком, YouTube і Фото. Підтримує й деякі сторонні застосунки.</li>
+      <li>До 15 завдань одночасно. Розклад запускає їх у визначений час або у відповідь на подію, а поставити на паузу можна на сторінці Scheduled.</li>
+      <li>Навички (skills): збережені інструкції, які викликають через «@» або які Gemini підхоплює сам.</li>
+      <li>Питає підтвердження перед листами, видаленням, передачею чутливих даних, покупками, платежами й надсиланням форм.</li>
+      <li>Виконує завдання в ізольованих віртуальних машинах Google Cloud, з фільтрами проти прихованих команд на сайтах.</li>
+    </ul></div>
+    <div class="blk blk--voice"><div class="blk__hd"><span class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3 class="dp">Як поставити завдання голосом</h3></div>
+      <p>Натисніть мікрофон у полі вводу, щоб надиктувати завдання, або кнопку Live, щоб поговорити. Через Gemini Live можна голосом поставити складне багатокрокове завдання, яке далі виконується саме.</p>
+      <p>З 14 грудня Live виконує кілька доручень прямо під час розмови й доробляє їх після того, як ви її закінчили, а потім надсилає сповіщення. Оновлення безкоштовне і працює більш ніж 70 мовами.</p>
+      <p>Розповідайте детально: мета, звідки брати дані, у якому вигляді віддати результат і до якого терміну. Чим більше подробиць, тим точніше агент виконає роботу.</p>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Що нового</h3><ul class="news">
+        <li><span class="date dp"><span class="lbl">17 лист.</span></span><span>Tasks стали безкоштовними в США, Японії, Кореї, Канаді, Австралії та Індії. Нова модель Gemini 4 Hydrogen.</span></li>
+        <li><span class="date dp"><span class="lbl">2 груд.</span></span><span>Безкоштовний доступ у 190 країнах і територіях.</span></li>
+        <li><span class="date dp"><span class="lbl">14 груд.</span></span><span>Оновлений Gemini Live: працює над кількома дорученнями під час розмови й завершує їх після неї. Розгортається по всьому світу на Android та iOS.</span></li>
+        <li><span class="date dp"><span class="lbl">14 груд.</span></span><span>Новий Gemini agent з окремою вкладкою Agent. Поки тільки США, Канада, Австралія й Південна Корея.</span></li>
+      </ul></div>
+      <div class="blk" style="gap:12px"><h3 class="dp">Ціна і доступ</h3>
+        <div class="kv"><span>Тарифи</span><span>Безкоштовно. Платні тарифи підвищують ліміти: AI Plus ($7,99/міс у США), AI Pro ($19,99), AI Ultra (від $99,99). Точних безкоштовних лімітів Google не публікує.</span></div>
+        <div class="kv"><span>Умови</span><span>Лише особистий акаунт Google, від 18 років, з увімкненою історією. Робочі й навчальні акаунти поки не підтримуються.</span></div>
+        <div class="kv"><span>Де працює</span><span>Застосунок Gemini на телефоні, застосунок для Mac і gemini.google.com. Дзвінки в заклади й покупки з Google Pay поки лише в США.</span></div>
+        <div class="kv kv--green"><span>Україна</span><span>Так. Tasks немає в ЄЕЗ, Британії, Швейцарії та Нігерії.</span></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="blk"><h3 class="dp">Мінуси</h3><ul class="mn list">
+        <li>Робочий акаунт Google Workspace не підійде, лише особистий.</li>
+        <li>Нова вкладка Agent в Україні поки недоступна.</li>
+        <li>Google називає функцію експериментальною і радить контролювати важливі задачі.</li>
+        <li>За довідкою Google, розклад не спрацює, якщо режим Task вимкнено або пристрій вимкнений.</li>
+        <li>Може масово змінювати ваші списки в Google Tasks без підтвердження.</li>
+        <li>Із сервісами поза Google працює скромніше, ніж конкуренти.</li>
+      </ul></div>
+      <div class="blk"><h3 class="dp">Як почати</h3><ol class="steps">
+        <li><span class="n dp"><span class="lbl">1</span></span><span>Відкрийте застосунок Gemini або gemini.google.com в особистому акаунті Google.</span></li>
+        <li><span class="n dp"><span class="lbl">2</span></span><span>Під полем вводу перемкніть Chat на Task або натисніть Live, щоб поставити завдання голосом.</span></li>
+        <li><span class="n dp"><span class="lbl">3</span></span><span>Підключіть Gmail, Календар і Диск у Connected Apps та опишіть першу задачу.</span></li>
+      </ol></div>
+    </div>
+    <div class="blk"><div style="display:grid;gap:4px"><h3 class="dp">Готові промпти для ІМІ</h3><p class="prompts-note">Скопіюйте промпт і відредагуйте під себе: те, що в квадратних дужках, замініть на свої дані. Можна й не копіювати, а надиктувати своїми словами.</p></div><div class="prompts">
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Аналітикам</span></span><p class="prompt__text">Зайди на сайти [список із 10 регіональних медіа], знайди матеріали за минулий тиждень про [тема] і збери їх у Google Таблицю: медіа, заголовок, дата, посилання, короткий зміст.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Юристам</span></span><p class="prompt__text">Підготуй чернетку запиту на публічну інформацію від імені Інституту масової інформації до [орган влади] щодо [питання], з посиланням на Закон України «Про доступ до публічної інформації». Збережи її в Google Docs.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Усім</span></span><p class="prompt__text">Щопонеділка о 9:00 переглядай мій Gmail за минулий тиждень і складай у Google Docs список листів, які чекають на мою відповідь.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Комунікаціям</span></span><p class="prompt__text">Зроби дослідження на тему [тема] з посиланнями на джерела і збережи результат як презентацію в Google Slides.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+      <div class="prompt"><span class="tag tag--tint prompt__who"><span class="lbl">Усім</span></span><p class="prompt__text">Знайди в пошті всі запрошення на заходи в січні й додай їх у Google Календар.</p><button class="btn btn--soft" type="button" data-copy><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="lbl">Копіювати</span></button></div>
+    </div></div>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12.5 4 4 8-9"/></svg><span class="lbl">Скопійовано</span></div>
+</body>
+</html>
