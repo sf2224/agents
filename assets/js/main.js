@@ -120,22 +120,6 @@
     });
   }
 
-  /* ───── Таблиця: підказка й тінь біля краю ───── */
-  document.querySelectorAll('.tbl-wrap').forEach((wrap) => {
-    const box = wrap.querySelector('.tbl-box');
-    if (!box) return;
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      const max = box.scrollWidth - box.clientWidth;
-      wrap.classList.toggle('is-start', box.scrollLeft < 4);
-      wrap.classList.toggle('is-end', max <= 4 || box.scrollLeft >= max - 4);
-    };
-    box.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
-    window.addEventListener('resize', update, { passive: true });
-    update();
-  });
-
   /* ───── Активний пункт меню ───── */
   const links = [...document.querySelectorAll('.nav a[href^="#"]')];
   const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
