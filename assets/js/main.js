@@ -49,7 +49,8 @@
       if (!dlg) return;
       closeMenu(false);
       dlg.showModal();
-      dlg.scrollTop = 0;
+      const sc = dlg.querySelector('.dlg__scroll');
+      if (sc) sc.scrollTop = 0;
     });
   });
   document.querySelectorAll('dialog.dlg').forEach((dlg) => {
@@ -118,6 +119,22 @@
       more.querySelector('.lbl').textContent = open ? 'Згорнути' : 'Показати весь промпт';
     });
   }
+
+  /* ───── Таблиця: підказка й тінь біля краю ───── */
+  document.querySelectorAll('.tbl-wrap').forEach((wrap) => {
+    const box = wrap.querySelector('.tbl-box');
+    if (!box) return;
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const max = box.scrollWidth - box.clientWidth;
+      wrap.classList.toggle('is-start', box.scrollLeft < 4);
+      wrap.classList.toggle('is-end', max <= 4 || box.scrollLeft >= max - 4);
+    };
+    box.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+  });
 
   /* ───── Активний пункт меню ───── */
   const links = [...document.querySelectorAll('.nav a[href^="#"]')];
