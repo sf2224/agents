@@ -338,5 +338,5 @@ dialog .toast { position: fixed; }
 .card__imi { display: flex; align-items: center; min-height: 44px; padding: 12px 16px; border-radius: 18px; background: var(--green-t); color: var(--green); font-size: 15px; font-weight: 600; line-height: 1.35; }
 
 /* ───── Продуктивність: блоки нижче першого екрана малюються, лише коли до них доходить прокрутка ───── */
-#voice, #cos, #compare, #choose, #safety, .foot { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+#voice, #cos, #compare, #safety, .foot { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 .card, .what__item, .choose__item, .voice__card, .prompt { contain: layout style; }
